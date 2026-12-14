@@ -1,5 +1,7 @@
-# Solo se publica index.html (cifrado). Todo lo demás queda fuera.
+# Solo se publica index.html (cifrado) y programa-10/index.html (cifrado). Todo lo demás queda fuera.
 *
 !.gitignore
 !index.html
 !.nojekyll
+!programa-10/
+!programa-10/index.html
